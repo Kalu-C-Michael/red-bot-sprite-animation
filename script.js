@@ -16,7 +16,7 @@ const spriteHeight = 205;
 
 
 let gameFrame = 0;
-const staggerFrames = 6;
+const staggerFrames = 9;
 const spriteAnimations = [];
 const animationStates = [
   {
